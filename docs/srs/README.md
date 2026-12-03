@@ -1,5 +1,7 @@
 # SRS 工作说明
 
+> 历史稿说明（2026-12-03）：联合项目已决定采用 CognitaNexus 课程定稿 SRS V2.1。本目录 V0.4 及其 AC/追踪记录保留作 OvO 历史成果，不再作为联合项目当前需求基线。见[基线决议](../requirements/adopted-cognitanexus-baseline-2026-12-03.md)。
+
 ## 当前成果入口
 
 - [SRS V0.4 总入口](OvO-SRS-Draft.md)

@@ -1,5 +1,7 @@
 # UML 图模清单与规范
 
+> 历史稿说明（2026-12-03）：联合项目已决定采用 CognitaNexus 课程定稿中经过评审的 UML。以下图源保留作 OvO 成员成果和差异对照，不能在未经核对时当作当前联合模型。见[基线决议](../requirements/adopted-cognitanexus-baseline-2026-12-03.md)。
+
 ## 当前必需图
 
 | 建议编号 | 图 | 关键覆盖 |

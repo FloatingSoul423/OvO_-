@@ -1,5 +1,7 @@
 # 需求基线引用与追溯说明
 
+> 更新（2026-12-03）：双方已决定以 CognitaNexus 的课程定稿与实施版本为准。本页以下为早期共同输入记录，不能代替当前基线；见[联合基线决议](adopted-cognitanexus-baseline-2026-12-03.md)。
+
 ## 当前共同输入
 
 - 协作仓库：<https://github.com/CognitaNexus/CognitaNexus>

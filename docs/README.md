@@ -1,5 +1,7 @@
 # 项目文档导航
 
+> **当前联合项目基线：CognitaNexus 版本。** 本仓库此前的 SRS、架构和构件设计材料已标记为历史候选；请先读[2026-12-03 基线决议与差异登记](requirements/adopted-cognitanexus-baseline-2026-12-03.md)。下表中的早期“当前状态”只记录当时进度。
+
 | 阶段/类型 | 入口 | 当前状态 |
 | --- | --- | --- |
 | 项目管理 | [当前进度与阶段计划](project-management/current-status.md) | 2026-10-24 更新；需求分析阶段进行中 |

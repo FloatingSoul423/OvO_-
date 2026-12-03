@@ -1,5 +1,7 @@
 # 需求分析成果导航
 
+> 历史稿说明（2026-12-03）：联合项目已决定采用 CognitaNexus 课程定稿中的需求分析报告及评审模型。本目录保留原有提交过程与本组成果，后续作为差异和来源证据。见[基线决议](../requirements/adopted-cognitanexus-baseline-2026-12-03.md)。
+
 本目录对应课程作业 3。正文源文件为 Markdown，提交件为同名 Word；PlantUML 模型源位于 `uml/`，本地渲染图位于 `uml/generated/`，CodeArts 正式源文件及配套导出图位于 `uml/codearts/`（采集图因个人交付结构保存在 `../uml/sequence-collection-ingestion/codearts/`）。
 
 |材料|源文件|提交状态|

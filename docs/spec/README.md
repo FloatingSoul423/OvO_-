@@ -1,5 +1,7 @@
 # 核心规则 SPEC
 
+> 历史稿说明（2026-12-03）：联合项目已决定采用 CognitaNexus 课程定稿 SPEC。本目录为 OvO 初稿，保留作差异对照，不再作为当前规则依据。见[基线决议](../requirements/adopted-cognitanexus-baseline-2026-12-03.md)。
+
 已形成[核心规则 SPEC Word 初稿](学术成果分享平台核心规则SPEC初稿V0.1.docx)与[可编辑源稿](学术成果分享平台核心规则SPEC初稿V0.1.md)，覆盖：
 
 1. 数据清洗与规范化；

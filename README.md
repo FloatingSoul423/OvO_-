@@ -1,5 +1,7 @@
 # 学术成果分享平台（本组仓库）
 
+> **联合项目基线（2026-12-03）：已决定采用 CognitaNexus 版本。** 课程需求以其 2026-11-11 定稿包为准；工程现状以对方仓库实际代码与配置为准。本仓库 SRS V0.4、作业4/5设计稿是历史候选，不再作为联合实施依据。来源、冲突与待核验项见[基线决议](docs/requirements/adopted-cognitanexus-baseline-2026-12-03.md)。
+
 本仓库用于《软件系统分析与设计》课程“学术成果分享平台”项目。2026-11-18 起进入作业5构件设计阶段，旧阶段材料保留供追踪。
 
 ## 关键链接
@@ -11,15 +13,15 @@
 
 > 注意：CognitaNexus 的 README 部分内容已经过时。涉及其实际架构、目录、依赖、配置和运行方式时，应以该仓库当前文件结构、配置文件和代码为准，不根据 README 推断。
 
-## 当前状态
+## 本仓库历史材料状态
 
-- 需求阶段：本组 SRS V0.4、SPEC、需求追踪与图模保存在 `docs/srs/`、`docs/spec/`、`docs/uml/`；共同基线仍为 V1.9。
-- 架构阶段：作业4材料保存在 [`docs/architecture/`](docs/architecture/README.md)，ADR 等部分决策尚待两组联合签认。
-- 构件阶段：作业5数据库、UI、接口说明书和可打开源文件已形成 [`AI 辅助参考初稿`](docs/component-design/README.md)；尚未与成员在仓库外的交付比对，目标环境验证、两小组对比和签认待完成。
+- 需求阶段：本组 SRS V0.4、SPEC、追踪与图模保存在 `docs/srs/`、`docs/spec/`、`docs/uml/`，作为历史候选；联合课程需求以对方定稿为准。
+- 架构阶段：本组作业4材料保存在 [`docs/architecture/`](docs/architecture/README.md)，其 MySQL/CSS 方案不再作为联合实施依据。
+- 构件阶段：本组作业5数据库、UI 和接口 [`AI 辅助参考初稿`](docs/component-design/README.md)保留供对照；正式联合构件文件须按对方版本重编。
 
 ## 当前阶段边界
 
-当前开展作业5构件设计与文件验证。数据库、UI 和接口均为设计稿；接口实现、部署与性能验收属于后续工作。完成状态及未决项见 [`docs/component-design/README.md`](docs/component-design/README.md)。
+本仓库保存 OvO 阶段成果和差异证据。联合项目后续需求、架构、构件与实现工作先按[已采用的基线](docs/requirements/adopted-cognitanexus-baseline-2026-12-03.md)核对；历史设计稿不能直接执行或提交为最终联合版。
 
 ## 目录
 
