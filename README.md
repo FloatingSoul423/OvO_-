@@ -7,6 +7,7 @@
 ## 关键链接
 
 - 协作小组仓库：[CognitaNexus](https://github.com/CognitaNexus/CognitaNexus)
+- 当前技术路线与待做事项：[2026-12-04 技术方案](docs/technical-plan/README.md)
 - 作业5初稿：[构件设计目录](docs/component-design/README.md)
 - 本组进度：[当前进度与阶段计划](docs/project-management/current-status.md)（早期记录，具体文件状态以仓库目录为准）
 - 本组已完成成果：[现成调研统计报告](docs/research/学术成果分享平台现成调研统计报告.docx)
